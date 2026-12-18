@@ -1,0 +1,3 @@
+domain_path: C:\MyVivadoHw\ProjectCode\Lab5\int_gen_soc_IL\int_gen_soc_vitis\int_gen\export\int_gen\sw\standalone_ps7_cortexa9_0
+app_src_dir: C:\Vivado4\Vitis\2023.2\data\embeddedsw\lib\sw_apps\hello_world
+template: hello_world
