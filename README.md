@@ -10,3 +10,10 @@ Verification and Results<br>
 I wrote a testbench that held sig_in high for five clock cycles. With interrupts enabled, int_out went high on the first cycle and stayed high until I cleared it on the fourth. It stayed low on the fifth cycle, showing that one rising edge generated only one interrupt. With interrupts disabled, the same input produced no interrupt.
 
 I also added an AXI4-Lite testbench to generate an interrupt, read its status, and clear it. In Vitis, I added a serial menu to enable, disable, generate, and clear interrupts. The interrupt service routine increments the count, prints it to the terminal, and clears the #interrupt. The menu also lets me check the register values and reset the count between tests.
+
+<br>
+
+reference
+<br>
+Lab manual <br>
+chatgpt
