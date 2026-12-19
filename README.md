@@ -23,5 +23,5 @@ I also added an AXI4-Lite testbench to generate an interrupt, read its status, a
 
 ## References
 
-- ECE 520/L Lab 5 – Interrupt Generator Lab Manual
+- Lab Manual
 - ChatGPT
