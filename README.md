@@ -2,7 +2,7 @@ Lab 5 – Interrupt Generator<br>
 Overview<br>
 In this lab, I designed a custom AXI4-Lite interrupt generator for the Zybo Z7. The goal was to send an interrupt from the programmable logic to the Zynq Processing System and use a C program in Vitis to handle it.
 Design Summary
-#I wrote the interrupt generator in Verilog and packaged it as an AXI4-Lite IP in Vivado. I connected the IP to the Zynq Processing System through the AXI Interconnect and wired int_out to IRQ_F2P[0].
+I wrote the interrupt generator in Verilog and packaged it as an AXI4-Lite IP in Vivado. I connected the IP to the Zynq Processing System through the AXI Interconnect and wired int_out to IRQ_F2P[0].
 <br>
 <img width="1043" height="427" alt="image" src="https://github.com/user-attachments/assets/ca0bea1a-15ed-4ccf-a7c5-c5da80fd84d0" />
 <br>
